@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "988897812264",
+    "project_id": "si-pamwal-men1",
+    "storage_bucket": "si-pamwal-men1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:988897812264:android:e88393903edc9a1736ba1d",
+        "android_client_info": {
+          "package_name": "build.gradle.kts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJ5cKK3_eWYnS7vQxqJ3BexekPM4qrp2A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:988897812264:android:08bc3530892b729b36ba1d",
+        "android_client_info": {
+          "package_name": "id.resimen1.sipamwal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJ5cKK3_eWYnS7vQxqJ3BexekPM4qrp2A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

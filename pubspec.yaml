@@ -1,0 +1,41 @@
+name: aplikasi_bp_resimen
+description: "Aplikasi SI-BP Resimen I Pasukan Pelopor"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.3.3
+  fl_chart: ^0.68.0
+  file_picker: ^8.1.4
+  shared_preferences: ^2.2.2
+  firebase_core: ^3.6.0     
+  cloud_firestore: ^5.4.4
+  firebase_auth: ^5.3.1
+  google_sign_in: 6.2.2
+  firebase_storage: ^12.4.10
+  url_launcher: ^6.3.3
+  http: ^1.6.0
+  excel: ^4.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/personel_oktober_2026.json
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/app_icon.jpg"
+  adaptive_icon_background: "#0F172A"
+  adaptive_icon_foreground: "assets/icon/app_icon.jpg"
